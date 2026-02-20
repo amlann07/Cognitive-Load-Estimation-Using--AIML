@@ -1,0 +1,32 @@
+.App {
+  min-height: 100vh;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+textarea::placeholder {
+  color: rgba(148, 163, 184, 0.4);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.95);
+}
